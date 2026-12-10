@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Generated at 2026-12-09T07:40:59.760Z; total variants: 51997; included: 4275; skipped: 47722; min price: 499.99; availability: in stock or orderable; categoryText: metafield heureka.categorytext; salesVoucher: metafield custom.sales_voucher -->
+<!-- Generated at 2026-12-10T13:40:04.391Z; total variants: 51997; included: 4276; skipped: 47721; min price: 499.99; availability: in stock or orderable; categoryText: metafield heureka.categorytext; salesVoucher: metafield custom.sales_voucher -->
 <SHOP>
   <SHOPITEM>
     <ITEM_ID>56264259961163</ITEM_ID>
@@ -237,7 +237,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Spotřebiče do kuchyně | Příslušenství k velkým kuchyňským spotřebičům | Příslušenství pro lednice</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8517521575112</EAN>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15464884207947</ITEMGROUP_ID>
   </SHOPITEM>
@@ -1032,7 +1032,7 @@
     <CATEGORYTEXT>Heureka.cz | Bílé zboží | Malé spotřebiče | Mixéry a šlehače | Příslušenství k mixérům a šlehačům</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8517521588983</EAN>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15464894267723</ITEMGROUP_ID>
   </SHOPITEM>
@@ -3567,7 +3567,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Spotřebiče do kuchyně | Příslušenství k velkým kuchyňským spotřebičům | Příslušenství k myčkám</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521800566</EAN>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15464916451659</ITEMGROUP_ID>
   </SHOPITEM>
@@ -7782,7 +7782,7 @@
     <CATEGORYTEXT>Heureka.cz | Bílé zboží | Malé spotřebiče | Kuchyňské roboty | Příslušenství ke kuchyňským robotům</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521739354</EAN>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15464944304459</ITEMGROUP_ID>
   </SHOPITEM>
@@ -11607,7 +11607,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Náhradní díly k velkým spotřebičům</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521644627</EAN>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15464965865803</ITEMGROUP_ID>
   </SHOPITEM>
@@ -14997,7 +14997,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Spotřebiče do kuchyně | Příslušenství k velkým kuchyňským spotřebičům | Police a šuplíky do lednic</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521658808</EAN>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15464983396683</ITEMGROUP_ID>
   </SHOPITEM>
@@ -15057,7 +15057,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Pračky a sušičky | Příslušenství k pračkám a sušičkám</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>4058212039574</EAN>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15464984117579</ITEMGROUP_ID>
   </SHOPITEM>
@@ -15147,7 +15147,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Náhradní díly k velkým spotřebičům</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8713411124617</EAN>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15464985100619</ITEMGROUP_ID>
   </SHOPITEM>
@@ -15942,7 +15942,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Spotřebiče do kuchyně | Vaření a ohřívání | Varné desky</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521669927</EAN>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15464991588683</ITEMGROUP_ID>
   </SHOPITEM>
@@ -16077,7 +16077,7 @@
     <CATEGORYTEXT>Heureka.cz | Domácí a osobní spotřebiče | Kuchyňské spotřebiče | Příslušenství ke kuchyňským spotřebičům | Příslušenství ke kuchyňským robotům | Ostatní příslušenství ke kuchyňským robotům</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521669873</EAN>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15464992211275</ITEMGROUP_ID>
   </SHOPITEM>
@@ -20427,7 +20427,7 @@
     <CATEGORYTEXT>Heureka.cz | Domácí a osobní spotřebiče | Kuchyňské spotřebiče | Příslušenství ke kuchyňským spotřebičům | Příslušenství ke kuchyňským robotům | Mísy ke kuchyňským robotům</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>4242002636962</EAN>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15465025765707</ITEMGROUP_ID>
   </SHOPITEM>
@@ -20592,7 +20592,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Pračky a sušičky | Příslušenství k pračkám a sušičkám</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521584299</EAN>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15465026552139</ITEMGROUP_ID>
   </SHOPITEM>
@@ -20952,7 +20952,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Spotřebiče do kuchyně | Příslušenství k velkým kuchyňským spotřebičům | Příslušenství pro lednice</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521651250</EAN>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15465028649291</ITEMGROUP_ID>
   </SHOPITEM>
@@ -26217,7 +26217,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Náhradní díly k velkým spotřebičům</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521640711</EAN>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15465062400331</ITEMGROUP_ID>
   </SHOPITEM>
@@ -26232,7 +26232,7 @@
     <CATEGORYTEXT>Heureka.cz | Domácí a osobní spotřebiče | Kuchyňské spotřebiče | Příslušenství ke kuchyňským spotřebičům | Příslušenství ke kuchyňským robotům | Mísy ke kuchyňským robotům</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521662201</EAN>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15465062433099</ITEMGROUP_ID>
   </SHOPITEM>
@@ -26742,7 +26742,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Pračky a sušičky | Příslušenství k pračkám a sušičkám</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521576218</EAN>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <DELIVERY_DATE>7</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15465065447755</ITEMGROUP_ID>
   </SHOPITEM>
@@ -28020,6 +28020,21 @@
     <DELIVERY_DATE>7</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15465071903051</ITEMGROUP_ID>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>56264549990731</ITEM_ID>
+    <PRODUCTNAME>00742719 Tlumič k pračce</PRODUCTNAME>
+    <PRODUCT>00742719 Tlumič k pračce</PRODUCT>
+    <DESCRIPTION>Tlumič prací vany 80 N do pračky Originální tlumič prací vany B/S/H/ 00742719 je mechanický náhradní díl určený pro vybrané automatické pračky a kombinované pračky se sušičkou Bosch a Siemens. Tlumič je připojen mezi pohyblivou prací vanu a pevnou spodní nebo boční konstrukci spotřebiče. Při praní a zejména při odstřeďování omezuje nežádoucí rozkmitání vany, tlumí prudké pohyby a pomáhá udržet buben pod kontrolou. Původní provedení dílu 00742719 má jmenovitou tlumicí sílu 80 N . Jde o třecí teleskopický tlumič s rozdílnými montážními otvory na jednotlivých koncích. V odborných katalozích se díl označuje také jako: tlumič pračky, tlumič prací vany, tlumič bubnu, třecí tlumič, amortizér pračky, Stoßdämpfer, shock absorber, friction damper. Katalogové číslo 00742719 označuje 1 samostatný tlumič . Nejde o pár ani kompletní sadu všech tlumičů použitých ve spotřebiči. Počet tlumičů se může podle konstrukce pračky lišit. Před objednáním proto vždy zkontrolujte počet kusů namontovaných ve spotřebiči a katalogové přiřazení podle úplného E-Nr. Původní katalogové číslo 00742719 bylo výrobcem nahrazeno aktuálním dílem 11051551 . Nově dodané provedení se může vzhledem, označením, barvou nebo některými konstrukčními detaily lišit, pokud je výrobcem vedeno jako schválená náhrada. K čemu tlumič prací vany slouží? Prací vana s bubnem je uvnitř pračky zavěšena na pružinách a podepřena tlumiči. Toto pružné zavěšení umožňuje vaně pohybovat se při nerovnoměrném rozložení prádla, ale současně musí zabránit nekontrolovaným nárazům do skříně. Tlumič 00742719 pomáhá: omezovat rozkmitání prací vany, tlumit prudké pohyby při rozběhu odstřeďování, omezovat nárazy vany do skříně spotřebiče, snižovat přenos vibrací do pláště a podlahy, stabilizovat buben při vysokých otáčkách, chránit hadice, kabeláž a další díly v okolí vany, omezovat mechanické namáhání pružin zavěšení, přispívat k tiššímu a stabilnějšímu provozu pračky. Tlumič nepodpírá vanu samostatně. Hmotnost sestavy nesou také horní pružiny a další konstrukční prvky spotřebiče. Jak třecí tlumič funguje? Tlumič má teleskopickou konstrukci. Při pohybu prací vany se jeho dvě hlavní části zasouvají a vysouvají vůči sobě. Uvnitř tlumiče vzniká řízený mechanický odpor, který: zpomaluje rychlý pohyb vany, přeměňuje část pohybové energie na teplo, omezuje opakované rozkmitání zavěšené sestavy, pomáhá vracet pohyb vany do kontrolovaného rozsahu. Jde o třecí tlumič, nikoli o běžný automobilový hydraulický tlumič naplněný olejem. Na jeho vnějším povrchu proto nemusí být vidět kapalina ani pístnice typická pro automobilové provedení. S postupným opotřebením se vnitřní třecí odpor snižuje. Tlumič se potom může pohybovat příliš lehce a nedokáže vanu dostatečně stabilizovat. Tlumicí síla 80 N Původní provedení 00742719 je označováno hodnotou 80 N . Tato hodnota vyjadřuje konstrukční tlumicí charakteristiku dílu. Nejde o: nosnost pračky, hmotnost podporované vany, sílu pružiny, maximální zatížení bubnu, utahovací moment montážního šroubu. Tlumič s jinou hodnotou odporu nelze použít pouze proto, že má podobnou délku a stejné otvory. Příliš slabý tlumič nemusí vanu dostatečně stabilizovat. Příliš tuhý nebo konstrukčně odlišný tlumič může změnit chování zavěšení, přenášet větší rázy do rámu nebo nesprávně spolupracovat s ostatními tlumiči. Aktuální náhradní díl 11051551 může mít odlišný vzhled nebo modernizované konstrukční provedení. Pokud jej B/S/H/ katalogově uvádí jako náhradu čísla 00742719, použije se aktuální originální varianta určená výrobcem. Montážní rozměry původního provedení Odborné katalogy u původního tlumiče 00742719 uvádějí přibližné technické údaje: Tlumicí síla: 80 N Rozteč středů otvorů ve stlačeném stavu: přibližně 195 mm Rozteč středů otvorů ve vysunutém stavu: přibližně 255 mm Menší montážní otvor: přibližně 8 mm Větší montážní otvor: přibližně 13,2 až 14 mm Provedení: teleskopický třecí tlumič Obsah balení: 1 kus Rozměry se měří mezi středy montážních otvorů, nikoli jako celková délka plastového těla. Údaj 13,2 nebo 14 mm představuje rozdílné zaokrouhlení a způsob měření většího otvoru v odborných katalozích. Některé alternativní náhrady mohou používat samostatnou redukční vložku nebo pouzdro. U originálního dílu se vždy řiďte skutečným aktuálně dodaným provedením a servisní dokumentací spotřebiče. Aktuální náhrada 11051551 B/S/H/ vede aktuální tlumič 11051551 jako náhradu za: 11039636 00742719 00673541 00660865 Pokud objednáte původní číslo 00742719, může být dodán aktuální nástupnický díl 11051551. Aktuální provedení se může lišit například: barvou plastového těla, tvarem vnějších výztuh, výrobním označením, provedením pouzdra v montážním otvoru, konstrukčním řešením vnitřního třecího prvku, celkovou délkou měřenou přes vnější konce, číselným údajem vytištěným na těle. Takové rozdíly nejsou závadou, pokud výrobce aktuální díl uvádí jako oficiální náhradu pro konkrétní E-Nr. pračky. Nahrazovaná katalogová čísla Vývojová řada tlumiče je v katalozích spojována zejména s čísly: 00660865 00673541 00742719 11039636 11051551 – aktuální náhrada Na původním tlumiči se mohou nacházet také interní výrobní nebo dodavatelská označení, například čísla výrobce tlumiče, datum výroby nebo označení tlumicí síly. Tato čísla nemusí být samostatnými objednacími čísly B/S/H/. Možná výrobní označení Na původních nebo přechodových provedeních se mohou vyskytovat označení související s výrobcem tlumiče Suspa a výrobní platformou, například: 80N 06230106 9000726540 9000446302 další výrobní a datové kódy. Samotná shoda jednoho vytištěného čísla nebo hodnoty 80 N není dostatečná pro určení kompatibility. Rozhodující je úplné objednací číslo náhradního dílu a katalogové přiřazení k pračce. Kdy může být potřeba výměna? Tlumiče se během provozu mechanicky opotřebovávají. Výměna může být potřebná zejména tehdy, když: pračka při odstřeďování výrazně vibruje, prací vana naráží do skříně, spotřebič se při vysokých otáčkách posouvá, z vnitřku pračky se ozývají silné tupé rány, vana se po zatlačení opakovaně dlouho houpe, tlumič se pohybuje téměř bez odporu, má tlumič výraznou boční vůli, je plastové tělo prasklé, je montážní oko deformované, je poškozené nebo chybí pouzdro montážního otvoru, je upevňovací čep uvolněný, došlo k mechanickému poškození při přepravě nebo jiné opravě, odborná diagnostika potvrdila nedostatečný tlumicí účinek. Samotná hlučnost nebo pohyb pračky automaticky neznamenají vadný tlumič. Před objednáním je nutné vyloučit jiné příčiny. Typické projevy opotřebených tlumičů Opotřebení se může projevovat například: prudkými pohyby vany při rozběhu odstřeďování, opakovanými nárazy při změně rychlosti bubnu, klepáním vany do předního, zadního nebo bočního pláště, silnými vibracemi přenášenými do podlahy, pohybem spotřebiče i při správném vyrovnání, neobvykle dlouhým rozkmitáním vany po zastavení bubnu, častým přerušováním odstřeďování kvůli nevyvážené náplni, zvýšeným namáháním manžety dveří, hadic a kabeláže. Elektronika moderní pračky může při nadměrném rozkmitání opakovaně snižovat otáčky, přeskládávat prádlo nebo odstřeďování úplně přerušit. Další možné příčiny vibrací Před výměnou tlumičů zkontrolujte také: správné odstranění přepravních pojistek, vodorovné a stabilní vyrovnání spotřebiče, dotažení pojistných matic stavitelných nožek, pevnost a rovnost podlahy, správné množství a rozložení prádla, stav horních pružin prací vany, upevnění protizávaží, stav ložisek bubnu, prasknutí kříže bubnu, cizí předmět mezi bubnem a vanou, poškození řemenice nebo pohonu, uvolněnou hadici nebo kabel narážející do skříně. Nový tlumič nevyřeší vibrace způsobené vadným ložiskem, uvolněným protizávažím, prasklým křížem bubnu nebo nestabilní podlahou. Jednoduchá orientační kontrola vany Při vypnuté a prázdné pračce lze opatrně zatlačit na buben nebo prací vanu směrem dolů a následně tlak uvolnit. Správně tlumená sestava by měla: pohybovat se plynule, vrátit se kontrolovaně, nezůstat dlouho rozkmitaná, nenarážet do skříně, nevydávat výrazné klepání od spodních úchytů. Tato zkouška je pouze orientační. Neumožňuje přesně změřit tlumicí sílu ani určit, který konkrétní tlumič je opotřebený. Kontrola vyjmutého tlumiče Po demontáži lze porovnat odpor jednotlivých tlumičů. Vadný díl se může projevovat: výrazně lehčím pohybem než ostatní kusy, nepravidelným odporem během zdvihu, mrtvým chodem bez tlumení, zadrháváním nebo zasekáváním, nadměrnou boční vůlí, praskáním vnitřního mechanismu, poškozeným montážním okem. Nový třecí tlumič může být při ručním stlačení velmi tuhý. To samo o sobě není závada. Výměna jednoho nebo všech tlumičů? Přestože se díl prodává po jednom kuse, pračka obvykle používá více tlumičů současně. Pokud jsou všechny tlumiče stejně staré a jeden z nich je výrazně opotřebený, je vhodné zkontrolovat celou sestavu. Výměna všech shodných tlumičů současně může pomoci: zachovat vyrovnaný tlumicí účinek na obou stranách vany, omezit rozdílné chování starého a nového dílu, snížit riziko brzké další opravy, obnovit stabilitu celé sestavy. Počet a typ tlumičů však vždy určete podle konkrétního spotřebiče. Některé konstrukce mohou používat rozdílné díly nebo jiný počet podpěrných prvků. Nekombinujte svévolně tlumiče různých sil, délek nebo konstrukcí. Vlastnosti Výrobce: B/S/H/ Původní katalogové číslo: 00742719 Zkrácené označení: 742719 Aktuální náhrada: 11051551 Typ dílu: třecí teleskopický tlumič prací vany Určení: vybrané pračky a pračky se sušičkou Tlumicí síla původního provedení: 80 N Rozteč otvorů ve stlačeném stavu: přibližně 195 mm Rozteč otvorů ve vysunutém stavu: přibližně 255 mm Menší montážní otvor: přibližně 8 mm Větší montážní otvor: přibližně 13,2 až 14 mm Konstrukce: plastové tělo s vnitřním třecím mechanismem Obsah balení: 1 tlumič Upevňovací čepy nebo šrouby: nejsou automaticky potvrzeny jako součást balení Co je součástí dodávky? Pod původním katalogovým číslem 00742719 se dodává: 1 kompletní tlumič prací vany. Protože je číslo nahrazeno aktuálním dílem, může být dodán: 1 aktuální originální tlumič 11051551 odpovídající katalogové náhradě B/S/H/. Součástí dodávky není automaticky: druhý nebo další tlumič, horní pružina prací vany, upevňovací čepy, montážní šrouby, pojistné podložky, spodní rám pračky, prací vana, buben, protizávaží, sada nářadí. Příslušenství a upevňovací prvky mohou být podle konstrukce spotřebiče vedeny jako samostatné náhradní díly. Před zahájením opravy zkontrolujte skutečný obsah zásilky. Kontrola před objednáním Před objednáním vždy ověřte: úplné E-Nr. pračky, výrobní index uvedený za lomítkem, katalogové přiřazení čísla 00742719 nebo 11051551, počet tlumičů použitých ve spotřebiči, označení původního tlumiče, tlumicí sílu původního provedení, rozteč montážních otvorů, průměr obou montážních otvorů, provedení upevňovacích čepů, stav držáků na vaně a spodním rámu. Neobjednávejte tlumič pouze podle hodnoty 80 N nebo přibližné délky. Stejně označené tlumiče mohou mít rozdílné montážní otvory, délku, pouzdra a upevňovací systém. Kontrola montážních držáků Před instalací nového dílu zkontrolujte oba body upevnění. Zaměřte se zejména na: praskliny plastové prací vany, ohnutý držák na spodním rámu, oválný nebo vydřený otvor, uvolněný montážní čep, poškozené závity šroubu, chybějící pojistku, korozi kovových částí, zbytky odlomeného pouzdra. Pokud je prasklý držák vany nebo spodní rám, samotná výměna tlumiče závadu nevyřeší. Kontrola ostatních tlumičů Pokud spotřebič používá více stejných tlumičů, porovnejte jejich stav. Kontrolujte: shodné katalogové nebo výrobní označení, podobný odpor při stlačení, mechanické poškození, boční vůli, stav montážních otvorů, pevnost upevnění. Výrazný rozdíl mezi jednotlivými tlumiči může způsobit nerovnoměrný pohyb vany. Doporučení k montáži Výměna vyžaduje přístup do spodní části pračky nebo demontáž některého krytu spotřebiče. Přesný postup závisí na konstrukci konkrétní modelové řady. Oprava může zahrnovat: odpojení spotřebiče od elektrické sítě, uzavření přívodu vody, odpojení a zajištění hadic, vypuštění zbytkové vody, vysunutí pračky z instalačního prostoru, demontáž spodního, zadního nebo předního krytu, bezpečné podepření prací vany, uvolnění montážních čepů tlumiče, montáž nového dílu, kontrolu všech upevňovacích bodů, opětovné sestavení a funkční zkoušku. Přesný servisní postup je nutné zvolit podle E-Nr. spotřebiče. Bezpečnost před opravou Před zahájením práce: vypněte spotřebič, vytáhněte síťovou vidlici ze zásuvky, uzavřete přívodní vodovodní kohout, vypusťte zbytkovou vodu přes servisní filtr, odpojte přívodní a odpadní hadici, pokud je to nutné, vyjměte prádlo z bubnu, zajistěte dostatek prostoru pro bezpečnou manipulaci. Pračka je těžká. K jejímu naklonění nebo přemístění použijte pomoc druhé osoby. Nepracujte pod spotřebičem, který je podepřen pouze rukou, vratkým předmětem nebo volně položeným kusem dřeva. Prací vana je těžká a pohyblivá Po odpojení tlumiče může prací vana změnit polohu nebo se prudce pohnout. Před demontáží: zajistěte vanu proti nekontrolovanému poklesu, nevkládejte prsty mezi vanu a rám, chraňte hadice a elektrické vodiče před napnutím, neodpojujte více podpěrných dílů současně bez odpovídajícího zajištění, použijte pevnou pracovní polohu spotřebiče. Nesprávně podepřená vana může poškodit manžetu dveří, hadice, kabeláž nebo montážní držák. Demontáž upevňovacích čepů Tlumič může být upevněn plastovými nebo kovovými čepy, šrouby nebo kombinací rozdílných prvků na obou koncích. Při demontáži: zdokumentujte původní orientaci tlumiče, zaznamenejte polohu většího a menšího otvoru, uvolněte pojistku čepu předepsaným způsobem, nevytloukejte plastový čep nekontrolovanými údery, podepřete držák, aby se nezlomil, zkontrolujte stav každého vyjmutého upevňovacího prvku. Poškozený čep nebo pojistku nepoužívejte opakovaně, pokud není schopna tlumič bezpečně zajistit. Orientace tlumiče Protože má původní díl rozdílné montážní otvory, je nutné zachovat správnou orientaci. Před vyjmutím původního tlumiče si poznamenejte: který konec je připojen k vaně, který konec je připojen ke spodnímu rámu, na které straně je otvor 8 mm, na které straně je větší otvor, směr případných nápisů nebo konstrukčních výstupků. Nový díl neotáčejte pouze podle toho, jak se snadněji vejde do prostoru. Řiďte se původní montáží a servisní dokumentací. Montáž nového tlumiče Před montáží porovnejte nový a původní díl. Zkontrolujte: katalogové přiřazení, celkovou konstrukci, průměry montážních otvorů, rozteč a rozsah pohybu, přítomnost potřebných pouzder, neporušenost plastového těla, správnou orientaci. Obecný postup montáže: nastavte tlumič do původní polohy, zarovnejte montážní otvory s držáky, vložte správné čepy nebo šrouby, zajistěte všechny pojistky, ověřte, že upevnění nemá nadměrnou vůli, uvolněte podepření vany až po úplném zajištění tlumiče. Tlumič nemažte, nerozebírejte a neupravujte jeho montážní otvory vrtáním nebo broušením. Výměna více tlumičů Pokud se mění více kusů, postupujte postupně a nenechávejte vanu bez podpory. Doporučuje se: měnit vždy pouze jeden tlumič v daném okamžiku, ostatní podpěry ponechat namontované, vanu dodatečně zajistit, u všech nových dílů použít shodné katalogové provedení, zkontrolovat všechny montážní čepy. Nekombinujte opotřebený 80N tlumič s náhodně zvoleným alternativním dílem jiné síly. Kontrola po montáži Před nasazením krytů zkontrolujte: úplné zasunutí všech upevňovacích čepů, správnou polohu pojistek, neporušenost držáků vany, volný pohyb tlumiče bez kontaktu s kabely a hadicemi, správnou polohu pružin zavěšení, pevnost protizávaží, nepřiskřípnutí vodičů. Po sestavení spotřebiče zkontrolujte: vodorovnou polohu pračky, pevné dosednutí všech nožek, správné připojení hadic, nepřítomnost úniku vody, klidný chod při praní, postupný rozběh odstřeďování, nepřítomnost nárazů vany do skříně. Zkušební provoz Po opravě proveďte nejprve kontrolní program bez plné náplně. Sledujte zejména: napouštění a vypouštění vody, pohyb vany při pomalém otáčení, neobvyklé klepání, kontakt tlumiče s jinými díly, stabilitu při postupném zvyšování otáček, těsnost všech spojů. Následně lze provést zkoušku s běžnou vyváženou náplní podle návodu spotřebiče. Pokud se objeví silné rázy, program přerušte a znovu zkontrolujte zavěšení vany. Pokud pračka po výměně stále skáče Zkontrolujte: zda byly vyměněny všechny vadné tlumiče, správnou orientaci každého dílu, úplné zajištění montážních čepů, stav pružin zavěšení, upevnění protizávaží, rovinu a stabilitu podlahy, nastavení nožek, ložiska a kříž bubnu, správné rozložení prádla, zda nejsou stále namontované přepravní šrouby. U některých náplní může pračka krátkodobě upravovat rozložení prádla. Trvalé silné nárazy však nejsou běžným provozním stavem. Pokud se ozývá klepání po opravě Možné příčiny zahrnují: nedostatečně zajištěný čep tlumiče, vůli v montážním oku, nesprávně vedenou hadici, kabel narážející do skříně, uvolněný kryt, uvolněné protizávaží, nesprávně upevněný tlumič, jinou mechanickou závadu nesouvisející s tlumičem. Spotřebič s výrazným klepáním dále nepoužívejte, dokud nebude příčina zjištěna. Údržba tlumiče Tlumič nevyžaduje běžné čištění ani mazání. Na díl neaplikujte: olej, vazelínu, silikonový sprej, penetrační mazivo, grafitové nebo jiné mazací prostředky. Mazivo může změnit třecí vlastnosti, poškodit některé plastové části nebo způsobit zachytávání nečistot. Tlumič není určen k uživatelskému rozebrání, doplnění vložky ani úpravě vnitřního mechanismu. Nevhodné opravy Poškozený tlumič neopravujte: lepením prasklého oka, svařováním plastového těla, vložením náhodné pryžové podložky, mazáním vnitřního mechanismu, vrtáním větších montážních otvorů, použitím běžného šroubu bez odpovídajícího pouzdra, zkracováním nebo prodlužováním těla. Tlumič je bezpečnostně a mechanicky významnou součástí zavěšení. Poškozený díl se nahrazuje kompletním odpovídajícím kusem. Související díly Tlumič pracuje společně s dalšími částmi zavěšení a pohonu: Horní pružiny: nesou prací vanu a umožňují její pružný pohyb. Prací vana: obsahuje otočný buben a vodu během praní. Buben: nese prádlo a otáčí se uvnitř vany. Protizávaží: omezuje dynamický pohyb sestavy. Kříž bubnu: spojuje buben s hřídelí a ložisky. Ložiska: umožňují plynulé otáčení bubnu. Stavitelné nožky: zajišťují stabilní a vodorovnou polohu celé pračky. Montážní čepy tlumičů: spojují tlumič s vanou a rámem. Přepravní pojistky: fixují vanu během přepravy a před prvním provozem se musí odstranit. Výměna tlumiče nevyřeší závadu způsobenou prasklým křížem, ložisky, pružinou nebo uvolněným protizávažím. Kompatibilita a značky Tlumič 00742719 a jeho aktuální náhrada 11051551 se podle katalogových přiřazení používají u vybraných spotřebičů značek: Bosch Siemens Constructa Neff Gaggenau Balay U dalších regionálních značek skupiny B/S/H/ se mohou vyskytovat konstrukčně příbuzné pračky. Kompatibilitu však nelze předpokládat bez přesného katalogového ověření. Kompatibilita a modelové řady Tlumič se objevuje zejména u vybraných praček a praček se sušičkou následujících základních modelových řad: Bosch WAK Bosch WAN Bosch WAP Bosch WAQ Bosch WAS Bosch WAT Bosch WAU Bosch WAV Bosch WAW Bosch WAX Bosch WAY Bosch WIS Bosch WIW Bosch WDU Bosch WNA Siemens WM Siemens WI Siemens WD Siemens iQ500 Siemens iQ700 Výčet obsahuje pouze základní modelové rodiny. Neznamená, že je tlumič kompatibilní se všemi spotřebiči uvedeného označení. V rámci stejné řady mohou být použity: tlumiče s odlišnou silou, jiné rozteče montážních otvorů, rozdílné průměry otvorů, jiný počet tlumičů, odlišné upevňovací čepy, různé díly podle výrobního indexu. Před objednáním vždy zkontrolujte: úplné E-Nr. spotřebiče, výrobní index uvedený za lomítkem, katalogové přiřazení čísla 00742719 nebo 11051551, počet tlumičů použitých v pračce, provedení původního tlumiče, rozměry montážních otvorů, způsob upevnění k vaně a rámu. Díl není univerzálním tlumičem pro všechny pračky Bosch a Siemens. Konkrétní modely ani E-Nr. kompatibilních spotřebičů nejsou v tomto popisu záměrně vypisovány. Upozornění Katalogové číslo 00742719 označuje 1 originální třecí tlumič prací vany B/S/H/ s původní tlumicí silou 80 N . Nejedná se o sadu dvou tlumičů, pružinu prací vany, stavitelnou nožku, montážní čep ani kompletní závěsný systém. Původní provedení má rozteč středů montážních otvorů přibližně 195 mm ve stlačeném a 255 mm ve vysunutém stavu . Otvory mají přibližně 8 mm a 13,2 až 14 mm . Číslo 00742719 bylo výrobcem nahrazeno aktuálním dílem 11051551 . Aktuálně dodaný originální tlumič se proto může od původního provedení vzhledově nebo konstrukčně lišit. Jedno balení obsahuje pouze jeden kus. Počet tlumičů namontovaných ve spotřebiči ověřte podle úplného E-Nr. Nekombinujte svévolně tlumiče rozdílné síly, délky nebo konstrukce. Pokud jsou ostatní tlumiče stejně staré a opotřebené, zkontrolujte celou sestavu. Před opravou spotřebič odpojte od elektrické sítě, uzavřete přívod vody a vypusťte zbytkovou vodu. Prací vana je těžká a pohyblivá. Před uvolněním tlumiče ji bezpečně zajistěte a chraňte hadice, kabeláž i ruce před sevřením. Pračka je těžký spotřebič. Při vysouvání, naklánění a pokládání použijte pomoc další osoby a pevné zajištění. Tlumič nemažte, nerozebírejte, nevrtejte do montážních otvorů a neopravujte prasklé oko lepidlem nebo svařováním. Pokud jsou poškozeny držáky na prací vaně nebo spodním rámu, samotná výměna tlumiče nestačí. Po opravě proveďte kontrolu upevnění, těsnosti, stability spotřebiče a zkušební odstřeďování. Výměnu doporučujeme svěřit kvalifikovanému servisnímu technikovi.</DESCRIPTION>
+    <URL>https://boschino.cz/products/00742719-tlumic-do-pracky-bosch-siemens?variant=56264549990731</URL>
+    <IMGURL>https://cdn.shopify.com/s/files/1/1001/0741/9979/files/00742719-tlumic-do-pracky-bosch-siemens.jpg?v=1781140728</IMGURL>
+    <PRICE_VAT>1764.00</PRICE_VAT>
+    <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Pračky a sušičky | Příslušenství k pračkám a sušičkám</CATEGORYTEXT>
+    <MANUFACTURER>BSH / Bosch</MANUFACTURER>
+    <EAN>8757521579967</EAN>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
+    <ITEMGROUP_ID>15465072066891</ITEMGROUP_ID>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>56264550023499</ITEM_ID>
@@ -30477,7 +30492,7 @@
     <CATEGORYTEXT>Heureka.cz | Domácí a osobní spotřebiče | Úklidové spotřebiče | Příslušenství pro úklidové spotřebiče | Trubky a tyče k vysavačům</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521665394</EAN>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15465088909643</ITEMGROUP_ID>
   </SHOPITEM>
@@ -30597,7 +30612,7 @@
     <CATEGORYTEXT>Heureka.cz | Domácí a osobní spotřebiče | Úklidové spotřebiče | Příslušenství pro úklidové spotřebiče | Hubice a kartáče k vysavačům</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521571862</EAN>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15465089892683</ITEMGROUP_ID>
   </SHOPITEM>
@@ -34017,7 +34032,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Spotřebiče do kuchyně | Vaření a ohřívání | Varné desky</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521633102</EAN>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15465114173771</ITEMGROUP_ID>
   </SHOPITEM>
@@ -36282,7 +36297,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Spotřebiče do kuchyně | Vaření a ohřívání | Varné desky</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521581144</EAN>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15493148213579</ITEMGROUP_ID>
   </SHOPITEM>
@@ -36612,7 +36627,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Spotřebiče do kuchyně | Vaření a ohřívání | Varné desky</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521671418</EAN>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15493153096011</ITEMGROUP_ID>
   </SHOPITEM>
@@ -39732,7 +39747,7 @@
     <CATEGORYTEXT>Heureka.cz | Velké spotřebiče | Spotřebiče do kuchyně | Příslušenství k velkým kuchyňským spotřebičům | Příslušenství pro trouby</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757521851445</EAN>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15506921554251</ITEMGROUP_ID>
   </SHOPITEM>
@@ -41988,9 +42003,9 @@
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>56447480103243</ITEM_ID>
-    <PRODUCTNAME>00646346 Knoflík plotny</PRODUCTNAME>
-    <PRODUCT>00646346 Knoflík plotny</PRODUCT>
-    <DESCRIPTION>Popis produktu: Knoflík plotny pro domácí spotřebič Bosch / Siemens Tento díl knoflík plotny je originální náhradní díl / příslušenství s kódem 00646346 . Je určen pro vybrané kompatibilní spotřebiče Bosch, Siemens a další spotřebiče skupiny BSH. Podle názvu, označení a charakteru dílu je zařazen pro domácí spotřebič Bosch / Siemens . Slouží k tomu, aby nahradil původní poškozenou nebo opotřebenou součást spotřebiče. K čemu slouží a kdy je potřeba výměna? Knoflík plotny je součást, která pomáhá obnovit správnou funkci spotřebiče a nahradit původní poškozený nebo opotřebený díl. Při výběru je důležité řídit se přesným označením dílu a kompatibilitou s konkrétním modelem spotřebiče. Výměnu tohoto dílu obvykle potřebujete v následujících situacích: původní díl je prasklý, ulomený nebo opotřebený. spotřebič kvůli závadě nepracuje správně. potřebujete obnovit původní funkci a bezpečné používání spotřebiče. díl chybí po předchozí opravě nebo údržbě. chcete zachovat původní konstrukční řešení výrobce. Vlastnosti a výhody Tento originální náhradní díl / originální příslušenství je vyroben tak, aby odpovídal konstrukčnímu řešení kompatibilních spotřebičů. Díky tomu: pomáhá obnovit správnou funkci spotřebiče typu domácí spotřebič Bosch / Siemens. je vhodný jako přímá náhrada za původní poškozený nebo opotřebený díl. umožňuje opravu bez zbytečné výměny celého spotřebiče. zachovává správné usazení a návaznost na okolní díly. je určen pro servisní opravy i domácí výměnu tam, kde to konstrukce spotřebiče umožňuje. Provedení a použití Díl 00646346 je veden jako Knoflík plotny . Používá se u vybraných modelů spotřebičů Bosch, Siemens a dalších značek skupiny BSH. Při montáži doporučujeme porovnat tvar, uchycení, rozměry a označení původního dílu s novým dílem. Doporučení k používání Díl používejte pouze v souladu s návodem a servisními pokyny ke konkrétnímu spotřebiči. Před montáží vždy odpojte spotřebič od elektrické sítě, případně uzavřete přívod vody nebo plynu, pokud se to daného spotřebiče týká. U složitějších oprav doporučujeme montáž svěřit kvalifikovanému servisu. Upozornění před objednáním Před objednáním si prosím ověřte kompatibilitu tohoto dílu s konkrétním modelem vašeho spotřebiče . U spotřebičů Bosch a Siemens doporučujeme kontrolu podle označení modelu E-Nr. , protože kompatibilita se může lišit podle výrobní série a provedení. Přehled kompatibilních spotřebičů naleznete níže na stránce.</DESCRIPTION>
+    <PRODUCTNAME>00646346 Knoflík plotny k varné desce</PRODUCTNAME>
+    <PRODUCT>00646346 Knoflík plotny k varné desce</PRODUCT>
+    <DESCRIPTION>Ovládací knoflík varné zóny Gaggenau 00646346 – VI 411, stříbrný Originální ovládací knoflík Gaggenau 00646346 je určen pro ovládání varné zóny u vybraných indukčních varných desek. Jedná se o přední knoflík pro levou stranu spotřebiče, který nahrazuje starší objednací kód 00607243 . Vhodnost vždy ověřte podle přesného E-Nr spotřebiče včetně indexu za lomítkem. K čemu slouží a kdy je potřeba výměna? Knoflík slouží k mechanickému ovládání varné zóny. Výměna je vhodná v případě, že je původní knoflík prasklý, ulomený, opotřebovaný, chybí nebo nedrží správně na ovládací hřídeli. Při výběru je nutné ověřit nejen vzhled knoflíku, ale také jeho polohu, provedení hřídele a kompatibilitu s konkrétní varnou deskou. Vlastnosti originální náhradní díl B/S/H/, objednací kód 00646346 , určen pro vybrané varné desky Gaggenau, provedení pro ovládání varné zóny VI 411, přední knoflík pro levou stranu spotřebiče, stříbrné provedení, značení ovládání 0, 1, 2, 3, 4, 6, 8, 10 a 12 , nahrazuje starší kód 00607243 , balení obsahuje 1 kus. Provedení a rozměry Knoflík má stříbrné provedení a je určen pro montáž na ovládací hřídel varné desky. Podle dostupných údajů má průměr přibližně 60 mm , výšku 76 mm a délku úchopové části přibližně 44 mm . Průměr hřídele je uváděn jako 6 / 4,6 mm . Před objednáním doporučujeme porovnat také tvar a provedení uchycení s původním dílem. Související díly Knoflík se používá společně s ovládací hřídelí a ovládací jednotkou varné desky. U některých provedení může být levý a pravý knoflík odlišný, proto nelze zaměňovat související díly pouze podle podobného vzhledu. Doporučení k používání a údržbě Knoflík čistěte měkkým vlhkým hadříkem bez abrazivních prostředků. Při nasazování nepoužívejte nadměrnou sílu a ověřte, že je správně usazený na hřídeli. Pokud je poškozená také ovládací hřídel nebo samotná ovládací jednotka, doporučujeme opravu svěřit kvalifikovanému servisu. Kompatibilita a značky Díl 00646346 je veden jako originální knoflík pro vybrané varné desky Gaggenau , zejména provedení VI 411. Kompatibilita se může lišit podle konkrétní varianty spotřebiče a polohy ovládacího prvku. Před objednáním vždy ověřte kompatibilitu podle úplného E-Nr spotřebiče. Upozornění Před demontáží knoflíku odpojte varnou desku od elektrické sítě a nechte ji vychladnout. Samotná shoda průměru nebo vzhledu nepotvrzuje kompatibilitu. Pokud si nejste jistí správným provedením, porovnejte objednací kód 00646346 s původním dílem nebo ověřte E-Nr spotřebiče.</DESCRIPTION>
     <URL>https://boschino.cz/products/00646346-knoflik-plotny-bosch-siemens?variant=56447480103243</URL>
     <IMGURL>https://cdn.shopify.com/s/files/1/1001/0741/9979/files/00646346-knoflik-plotny-bosch-siemens.png?v=1781187824</IMGURL>
     <PRICE_VAT>3700.00</PRICE_VAT>
@@ -51897,7 +51912,7 @@
     <CATEGORYTEXT>Heureka.cz | Bílé zboží | Malé spotřebiče | Kuchyňské roboty | Příslušenství ke kuchyňským robotům</CATEGORYTEXT>
     <MANUFACTURER>BSH / Bosch</MANUFACTURER>
     <EAN>8757522125231</EAN>
-    <DELIVERY_DATE>7</DELIVERY_DATE>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
     <SPECIAL_SERVICE>Nákup s jistotou podle modelu spotřebiče. Kompletní databáze BSH - Bosch Siemens Gaggenau Constructa Neff Balay atd.</SPECIAL_SERVICE>
     <ITEMGROUP_ID>15510348529995</ITEMGROUP_ID>
   </SHOPITEM>
@@ -57513,9 +57528,9 @@
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>56453121802571</ITEM_ID>
-    <PRODUCTNAME>11039341 Náhrada mixovací nádoby do kuchyňského robotu</PRODUCTNAME>
-    <PRODUCT>11039341 Náhrada mixovací nádoby do kuchyňského robotu</PRODUCT>
-    <DESCRIPTION></DESCRIPTION>
+    <PRODUCTNAME>11039341 Nádoba ke kuchyňskému robotu</PRODUCTNAME>
+    <PRODUCT>11039341 Nádoba ke kuchyňskému robotu</PRODUCT>
+    <DESCRIPTION>Náhradní nerezová mísa do kuchyňského robotu Bosch 11039341 – černé plastové výstupky Originální náhradní mísa Bosch 11039341 je určena pro vybrané kuchyňské roboty Bosch. Je vyrobena z nerezové oceli a opatřena černými plastovými výstupky. Díl nahrazuje původní objednací kód 11039353 . Vhodnost vždy ověřte podle přesného E-Nr kuchyňského robotu včetně indexu za lomítkem. K čemu slouží a kdy je potřeba výměna? Mísa slouží k přípravě a zpracování surovin v kuchyňském robotu. Výměna je vhodná v případě, že je původní mísa poškozená, deformovaná, silně opotřebovaná nebo chybí. Nová mísa může také nahradit původní díl 11039353 , který již není dostupný. Vlastnosti originální náhradní díl B/S/H/, objednací kód 11039341 , náhradní mísa do kuchyňského robotu, nerezové provedení, černé plastové výstupky, určena pro vybrané kuchyňské roboty Bosch, nahrazuje původní kód 11039353 , balení obsahuje 1 kus. Provedení a rozměry Jedná se o nerezovou mísu s černými plastovými výstupky určenými pro správné usazení v kompatibilním kuchyňském robotu. Přesné rozměry ani objem mísy nejsou v dostupné oficiální produktové dokumentaci uvedeny, proto není vhodné ověřovat kompatibilitu pouze podle vzhledu nebo rozměrů podobné mísy. Související díly Mísa se používá společně s víkem a pracovními nástroji konkrétního kuchyňského robotu. Víko, metly, hnětací háky a další příslušenství mají samostatná objednací čísla a nejsou součástí tohoto balení. Doporučení k používání a údržbě Před použitím mísu umyjte a osušte. Při nasazování zkontrolujte, že je správně usazená a pevně drží v základně robotu. Při čištění postupujte podle návodu ke konkrétnímu kuchyňskému robotu a nepoužívejte prostředky, které by mohly poškodit nerezový povrch nebo plastové výstupky. Kompatibilita a značky Díl 11039341 je veden jako náhradní mísa pro vybrané kuchyňské roboty Bosch , zejména některá provedení řady MUM Serie 2. Kompatibilita se může lišit podle konkrétní varianty spotřebiče. Před objednáním vždy ověřte vhodnost podle úplného E-Nr kuchyňského robotu. Upozornění Před nasazením nebo sejmutím mísy kuchyňský robot vypněte a odpojte od elektrické sítě. Mísu nepoužívejte, pokud nejde správně usadit nebo pokud jsou poškozené její plastové výstupky. Samotná shoda vzhledu nebo označení řady MUM nepotvrzuje kompatibilitu.</DESCRIPTION>
     <URL>https://boschino.cz/products/11039341-nahrada-mixovaci-nadoby-bosch-siemens?variant=56453121802571</URL>
     <IMGURL>https://cdn.shopify.com/s/files/1/1001/0741/9979/files/11039341-nahrada-mixovaci-nadoby-do-kuchynskeho-robotu-bosch-siemens.png?v=1781337674</IMGURL>
     <PRICE_VAT>1155.00</PRICE_VAT>
